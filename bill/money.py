@@ -17,7 +17,7 @@ def tip(subtotal: int, percent: int) -> int:
     """The tip in cents. Half a cent rounds up."""
     _check("subtotal", subtotal, 0)
     _check("percent", percent, 0, MAX_TIP_PERCENT)
-    return (subtotal * percent + 500) // 100
+    return (subtotal * percent + 50) // 100
 
 
 def total(subtotal: int, percent: int) -> int:
